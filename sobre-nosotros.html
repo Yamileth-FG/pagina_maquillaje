@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Conoce más sobre Tienda de Maquillaje Elegante, tu destino para productos de belleza de marcas premium." />
+  <meta name="keywords" content="maquillaje, belleza, sobre nosotros, cosméticos, tienda elegante" />
+  <title>Sobre Nosotros - Tienda de Maquillaje Elegante</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fce4ec;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ff4081, #e91e63);
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0.5rem 0;
+      margin: 0;
+    }
+
+    nav ul li {
+      display: inline-block;
+      margin: 0 1rem;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #fce4ec;
+      text-decoration: underline;
+    }
+
+    nav ul li a i {
+      margin-right: 0.5rem;
+    }
+
+    .search-bar {
+      max-width: 600px;
+      margin: 1rem auto;
+      display: flex;
+      justify-content: center;
+    }
+
+    .search-bar input {
+      flex: 1;
+      padding: 0.8rem;
+      border: 1px solid #ff4081;
+      border-radius: 25px 0 0 25px;
+      outline: none;
+    }
+
+    .search-bar button {
+      background: linear-gradient(135deg, #e91e63, #ff4081);
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 0 25px 25px 0;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.3s ease;
+    }
+
+    .search-bar button:hover {
+      background: linear-gradient(135deg, #c2185b, #d81b60);
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    h2, h3 {
+      font-family: 'Playfair Display', serif;
+      color: #e91e63;
+      margin-top: 2rem;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      text-align: center;
+    }
+
+    h3 {
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-container {
+      background: white;
+      border-radius: 15px;
+      padding: 1.8rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 20px rgba(233, 30, 99, 0.1);
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    .section-container p, .section-container ul {
+      font-size: 1.1rem;
+      color: #555;
+      line-height: 1.8;
+    }
+
+    .section-container ul {
+      list-style: disc;
+      padding-left: 2rem;
+    }
+
+    .section-container li {
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background: #ff4081;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .section-container {
+        padding: 1.2rem;
+      }
+      h2 {
+        font-size: 2rem;
+      }
+      h3 {
+        font-size: 1.5rem;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tienda de Maquillaje Elegante</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+        <li><a href="productos.html"><i class="fas fa-box"></i> Productos</a></li>
+        <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+        <li><a href="sobre-nosotros.html"><i class="fas fa-info-circle"></i> Sobre Nosotros</a></li>
+        <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Carrito (<span id="cart-count">0</span>)</a></li>
+        <li id="auth-link"><a href="login.html"><i class="fas fa-sign-in-alt"></i> Iniciar Sesión</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>¿Quiénes Somos?</h2>
+
+    <div class="section-container">
+      <p>En Tienda de Maquillaje Elegante, somos más que una tienda online: somos un equipo apasionado por la belleza y el cuidado personal, comprometido con ofrecer una experiencia de compra excepcional. Nos especializamos en productos de maquillaje de alta calidad de marcas reconocidas mundialmente, como e.l.f., Dior, Rare Beauty, L'Oréal, Maybelline, NARS y Fenty Beauty.</p>
+    </div>
+
+    <h3>Nuestra Historia</h3>
+    <div class="section-container">
+      <p>Fundada en 2020, Tienda de Maquillaje Elegante nació con la visión de transformar la forma en que las personas acceden a productos de belleza de primera calidad. Desde nuestros inicios, nos hemos dedicado a curar un catálogo que combina la excelencia de marcas internacionales con un enfoque en la accesibilidad y la sostenibilidad.</p>
+    </div>
+
+    <h3>Nuestra Misión</h3>
+    <div class="section-container">
+      <p>Proporcionar una experiencia de compra sofisticada y personalizada, ofreciendo productos auténticos y de alta calidad que realcen la belleza natural de nuestros clientes.</p>
+    </div>
+
+    <h3>Nuestra Visión</h3>
+    <div class="section-container">
+      <p>Ser la tienda de maquillaje en línea líder en América Latina, reconocida por nuestra dedicación a la excelencia, innovación e inclusión.</p>
+    </div>
+
+    <h3>Nuestros Valores</h3>
+    <div class="section-container">
+      <ul>
+        <li><strong>Calidad:</strong> Productos con fórmulas seguras, efectivas y de alto rendimiento.</li>
+        <li><strong>Inclusión:</strong> Celebramos la diversidad y ofrecemos opciones para todos los tonos de piel.</li>
+        <li><strong>Sostenibilidad:</strong> Trabajamos con marcas que priorizan prácticas éticas y ecológicas.</li>
+        <li><strong>Servicio:</strong> Atención personalizada y compromiso con la satisfacción del cliente.</li>
+        <li><strong>Innovación:</strong> Catálogo actualizado con lo último en tendencias y tecnología.</li>
+      </ul>
+    </div>
+
+    <h3>Nuestro Compromiso</h3>
+    <div class="section-container">
+      <p>Creemos que la belleza es una forma de expresión personal. Por eso, ofrecemos productos, inspiración y asesoramiento para ayudarte a descubrir y potenciar tu mejor versión.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Tienda de Maquillaje Elegante. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    // Contador de carrito persistente
+    let cartCount = localStorage.getItem('cartCount') ? parseInt(localStorage.getItem('cartCount')) : 0;
+    document.getElementById("cart-count").textContent = cartCount;
+
+    // Sesión
+    const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
+    const authLink = document.getElementById("auth-link");
+    if (isLoggedIn) {
+      authLink.innerHTML = '<a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a>';
+    }
+
+    function logout() {
+      localStorage.removeItem('isLoggedIn');
+      alert("Sesión cerrada.");
+      window.location.href = "login.html";
+    }
+
+    // Búsqueda simulada
+    function searchProducts() {
+      const input = document.getElementById("search-input")?.value?.toLowerCase();
+      if (input) {
+        alert(`Buscando: ${input}. Redirigiendo a la página de productos...`);
+        window.location.href = "productos.html";
+      }
+    }
+
+    document.querySelector(".search-bar button")?.addEventListener("click", searchProducts);
+    document.getElementById("search-input")?.addEventListener("keypress", function(event) {
+      if (event.key === "Enter") {
+        searchProducts();
+      }
+    });
+  </script>
+</body>
+</html>

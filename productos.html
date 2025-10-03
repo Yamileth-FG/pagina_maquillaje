@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explora nuestro catálogo de productos de maquillaje de marcas premium como e.l.f., Dior, Rare Beauty, L'Oréal, Maybelline y más.">
+    <meta name="keywords" content="maquillaje, belleza, cosméticos, e.l.f., Dior, Rare Beauty, L'Oréal, Maybelline">
+    <title>Nuestros Productos - Tienda de Maquillaje Elegante</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+        body {
+            font-family: 'Open Sans', Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fce4ec;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff4081, #e91e63);
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0.5rem 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 1rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #fce4ec;
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #e91e63;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 20px rgba(233, 30, 99, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(233, 30, 99, 0.2);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+
+        .product-card h3 {
+            font-family: 'Playfair Display', serif;
+            color: #e91e63;
+            font-size: 1.5rem;
+            margin: 0.5rem 0;
+        }
+
+        .product-card p {
+            color: #666;
+            font-size: 1.2rem;
+            margin: 0.5rem 0;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #e91e63, #ff4081);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s;
+            margin-top: 1rem;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #c2185b, #d81b60);
+        }
+
+        .search-bar {
+            max-width: 600px;
+            margin: 1rem auto;
+            display: flex;
+            justify-content: center;
+        }
+
+        .search-bar input {
+            flex: 1;
+            padding: 0.8rem;
+            border: 1px solid #ff4081;
+            border-radius: 25px 0 0 25px;
+        }
+
+        .search-bar button {
+            border-radius: 0 25px 25px 0;
+        }
+
+        footer {
+            background: #ff4081;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+
+        nav ul li a i {
+            margin-right: 0.5rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tienda de Maquillaje Elegante</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="productos.html"><i class="fas fa-box"></i> Productos</a></li>
+                <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                <li><a href="sobre-nosotros.html"><i class="fas fa-info-circle"></i> Sobre Nosotros</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Carrito (<span id="cart-count">0</span>)</a></li>
+                <li id="auth-link"><a href="login.html"><i class="fas fa-sign-in-alt"></i> Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+      
+    </header>
+    <main>
+        <h2>Catálogo de Productos</h2>
+        <p>Explora nuestra selección de marcas premium.</p>
+        <div class="product-grid" id="product-grid">
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="Glow Reviver Lip Oil e.l.f. Cosmetics">
+                <h3>Glow Reviver Lip Oil e.l.f. Cosmetics</h3>
+                <p>$385</p>
+                <button class="btn" onclick="addToCart('Glow Reviver Lip Oil e.l.f. Cosmetics', 385)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,UklGRgoFAABXRUJQVlA4IP4EAADQIACdASq6ALoAPp1MokwlpCMiI9PJwLATiWlu4W/FN/PRUCC7bZdDCP64bClMi/u3Lyoo/YqOKMJLFKBo58WgG4yJcqh7c71o85YW//WvC6pRM3UW1jLqBo58kbz39/ZrlAoxAIQAmTHbHr+3b1wtbKyWKT8KNbCy9MTa4C1vPRQmB0c+roX51Gpi5BJ74LVJozmK7u6GwVkLuD5Mp1PbgecCxSgaB25Vpk4bcIIRME5yjJ0kjBoBU0DThFLOQlJwlnI6H3Dt1Tw4Nw8hweNaNJJOSzedmHZM3MCySWbnSSMGdEtNXlLEh6bU99uqpzFuKipgz7Q8FwUZ7tS/b8J88hLaBFfy3/8rs6lYAWoAAP7+cvMmor9ZfqfV3s1Iy+dzK2lE5H7bsnvC+AWOlDf33TvouqPPwgyL4N8DBd14bnaN9kRiZaqwhUsUqfWCbW4U2W16DE0KHkayPW64SGuHy1P3LSMLYFoPnbgxH2paia8bBtq1RzvHpZFRnvCquFiGQXjQEavIQAC8d2fdGMGV53iN6PBgPHB9Spvp7r/JO1cNRpIXfKyAxU2Q7KpNKYF/7EvcBnrhqohy/66/UWrusIQDz17Yrbfno+shEGSYOTX2HKxL81AijC0Y+ftX6NwAbQco7oqVFgjfMucfpy3LFYo/zEaHS6daQ+yaQMPNpAkGHZhx0HdO8H1TaVWf0s3o7+Scya4Rc+jDvJGH/N1NEBA+5r3lFgptVxIhW9FBtLPtiHqTFt3m+63J3z2N+4I31DaqAtzMwhS/Bj/oSrdrTdrOvICqrJ6U1KRQM5ACG0TAXbPv6PV+aT/XnqWfT3uFWvI0fxrPijUWYwzYl8wzJamF9G0Me4vJoaSt4lxOrulKGMd8k9gbBbl6rJybR+8aMqOSBfd+4ApLnGRiVRB2zsD2Kjs4DEIaKO4flr5juXvalf9837HUX9stdL/3W3wANt9gVUEkyWCXKXTlHeDIK6F7PjkVifZZgD94TtE8HP+Phexei/uH/HVrQdarMb0bpfhDEAMpwbkOmmJD/eF2X2FVsT/3dDsii/SeU+mDLqoneMaPwjADfgAuA5mFBNtNz/+gEXfzTZ6zax/K8Ya2UCprbccepHg0lsDuq7H1nj+04kNeBqaWQpTbsokynoCbwLQPSxCNkQ+Yxj0vWnvj3ht2qZqsN7HBNp0FgXHGkZqxf0Ux6L0+4oRQvVUgqambfsiJDxq8vSRq4FWf+Q9KTQ9BD/6FExkNr5ttKHt7yjtiFab1iLrG/WQklmb69q+IUQuRb8en5XJZ4JxpVcfMtqumH+JdzOxnm2eVUN6BVjk3h1xWQHCFaGnz3cwG0nGyxXYbjvGMtxIV5Y/8QsHmt16ELvgEoJyHupQTyflwiTjI0pZtg1jDQsAf6Lc0IRml8ikCLBPQ731LyVucPbMwJMuKCY1vkI3NX4aZcuBWB63hPnKJLDiodl2fhJiqWmgLPZHLxNK+05vj0sQixlBTTWQphOmu4Kc9PF1QrQCpmA7zUJ/39qp9aOjd/MPIU3nidUA2O4qTXSdQnFEhLLWZ3CyX1KHmgj3h7j9EHVWhPdBTqDj6+T6nGgNlFP0zR9Qzh/WnjUJxgHxp+KJ3zYr5GXld+inZL8ki4gwyZAmkXBc6k8hy7JCXVvPy+LuL2v4EuT4ilvEPSkur/pUH4uVmc9Bzq4E4afLhQrqAAAA=" alt="e.l.f. Power Grip Primer">
+                <h3>e.l.f. Power Grip Primer</h3>
+                <p>$374</p>
+                <button class="btn" onclick="addToCart('e.l.f. Power Grip Primer', 374)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="Putty Blush e.l.f.">
+                <h3>Putty Blush e.l.f.</h3>
+                <p>$348</p>
+                <button class="btn" onclick="addToCart('Putty Blush e.l.f.', 348)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="Base Filtrante Líquida e.l.f. Cosmetics">
+                <h3>Base Filtrante Líquida e.l.f. Cosmetics</h3>
+                <p>$300</p>
+                <button class="btn" onclick="addToCart('Base Filtrante Líquida e.l.f. Cosmetics', 300)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.6o3eNahGq21J1woPn16sfwHaIA?w=195&h=210&c=7&r=0&o=7&pid=1.7&rm=3" alt="Labial Dior Addict Lip Tint">
+                <h3>Labial Dior Addict Lip Tint</h3>
+                <p>$910</p>
+                <button class="btn" onclick="addToCart('Labial Dior Addict Lip Tint', 910)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.ldpMvBGFAigxb6twoCW0rAHaFi?w=237&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Blush en Polvo Compacto Dior Rosy Glow Backstage">
+                <h3>Blush en Polvo Compacto Dior Rosy Glow Backstage</h3>
+                <p>$1,400</p>
+                <button class="btn" onclick="addToCart('Blush en Polvo Compacto Dior Rosy Glow Backstage', 1400)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.phMKK9Cs9HRGeJiX7NLHdQHaD4?w=341&h=180&c=7&r=0&o=5&pid=1.7" alt="Dior Addict Lip Glow Oil">
+                <h3>Dior Addict Lip Glow Oil</h3>
+                <p>$930</p>
+                <button class="btn" onclick="addToCart('Dior Addict Lip Glow Oil', 930)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.XDngRQK4bSh-5Hq98NpQlQHaHa?w=191&h=191&c=7&r=0&o=7&pid=1.7&rm=3" alt="Paleta de Iluminador Dior">
+                <h3>Paleta de Iluminador Dior</h3>
+                <p>$1,600</p>
+                <button class="btn" onclick="addToCart('Paleta de Iluminador Dior', 1600)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.BfzvwHQMJKuXJ1kjvyOwcgHaKe?w=130&h=184&c=7&r=0&o=7&pid=1.7&rm=3" alt="Contorno en Barra Rare Beauty">
+                <h3>Contorno en Barra Rare Beauty</h3>
+                <p>$970</p>
+                <button class="btn" onclick="addToCart('Contorno en Barra Rare Beauty', 970)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.wlf0R40EO9qn-3DxgV_mtQHaE8?w=232&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Rare Beauty Liquid Blush">
+                <h3>Rare Beauty Liquid Blush</h3>
+                <p>$1,200</p>
+                <button class="btn" onclick="addToCart('Rare Beauty Liquid Blush', 1200)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.qC5MOvylVUAs90zorbaiuQHaIZ?w=190&h=216&c=7&r=0&o=7&pid=1.7&rm=3" alt="Rare Beauty Lip Oil">
+                <h3>Rare Beauty Lip Oil</h3>
+                <p>$800</p>
+                <button class="btn" onclick="addToCart('Rare Beauty Lip Oil', 800)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.xELRAHJoWiK5H5bhO5WEFwHaHa?w=195&h=195&c=7&r=0&o=7&pid=1.7&rm=3" alt="Rare Beauty Positive Light Under Eye Brightener">
+                <h3>Rare Beauty Positive Light Under Eye Brightener</h3>
+                <p>$585</p>
+                <button class="btn" onclick="addToCart('Rare Beauty Positive Light Under Eye Brightener', 585)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.-jfVo3BSoOuWe-7q_uwz0wHaHa?w=186&h=186&c=7&r=0&o=7&pid=1.7&rm=3" alt="L'Oréal True Match Super-Blendable Makeup">
+                <h3>L'Oréal True Match Super-Blendable Makeup</h3>
+                <p>$45</p>
+                <button class="btn" onclick="addToCart('L'Oréal True Match Super-Blendable Makeup', 45)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="L'Oréal Voluminous Lash Paradise Mascara">
+                <h3>L'Oréal Voluminous Lash Paradise Mascara</h3>
+                <p>$38</p>
+                <button class="btn" onclick="addToCart('L'Oréal Voluminous Lash Paradise Mascara', 38)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.LpGT1DXKgKscREzK-y_BHQHaJ4?w=142&h=190&c=7&r=0&o=7&pid=1.7&rm=3" alt="L'Oréal Colour Riche Lipstick">
+                <h3>L'Oréal Colour Riche Lipstick</h3>
+                <p>$28</p>
+                <button class="btn" onclick="addToCart('L'Oréal Colour Riche Lipstick', 28)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="L'Oréal Infallible Full Wear Concealer">
+                <h3>L'Oréal Infallible Full Wear Concealer</h3>
+                <p>$32</p>
+                <button class="btn" onclick="addToCart('L'Oréal Infallible Full Wear Concealer', 32)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="Maybelline SuperStay Matte Ink Liquid Lipstick">
+                <h3>Maybelline SuperStay Matte Ink Liquid Lipstick</h3>
+                <p>$25</p>
+                <button class="btn" onclick="addToCart('Maybelline SuperStay Matte Ink Liquid Lipstick', 25)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="Maybelline Sky High Washable Mascara">
+                <h3>Maybelline Sky High Washable Mascara</h3>
+                <p>$35</p>
+                <button class="btn" onclick="addToCart('Maybelline Sky High Washable Mascara', 35)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="Maybelline Fit Me Matte + Poreless Foundation">
+                <h3>Maybelline Fit Me Matte + Poreless Foundation</h3>
+                <p>$22</p>
+                <button class="btn" onclick="addToCart('Maybelline Fit Me Matte + Poreless Foundation', 22)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="Maybelline Instant Age Rewind Concealer">
+                <h3>Maybelline Instant Age Rewind Concealer</h3>
+                <p>$29</p>
+                <button class="btn" onclick="addToCart('Maybelline Instant Age Rewind Concealer', 29)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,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" alt="NARS Orgasm Blush">
+                <h3>NARS Orgasm Blush</h3>
+                <p>$85</p>
+                <button class="btn" onclick="addToCart('NARS Orgasm Blush', 85)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="data:image/webp;base64,UklGRhoEAABXRUJQVlA4IA4EAADQHACdASqOALQAPp1KoEwlpCMiIjSa6LATiWdu3V7MYI3AP4BTvuIvT34Rn2Z/HXn1eh/+v7gf8q/rP6y9ob9o/ZH/Z0jNbfPdr2X6huR7a13ku03sED1VKnPyoBjyrvVVAddiyhUAYYUAcuE7G9FNlL9UfHDW1qJMnws1G0i6Z1hi77N0XXxJPU25oymBPswuxKaBmBQIKJ3ouvh5LPqmV8iRxNWCHB5OZQ5kvXbgFrdLuKc3qUXliaNFtIxfbn60HcS86R93zu8TopQYrC/D6X1Gfx7Djketnd+qor8AH3lImuYCSFClKRNGmwpCAAD++bEQu41Xv7QX/vvGce+YijvhhQxabHYVG7EuAd4Veaw9vbUlSATf4FUcFS4EMzpHSZPJJf7M2kDdv8dnt40D016hih8RlATdJraUB6jH4V60DMsDqG7qJiP7nH54khvfo+Pseb01NFRCoMut8Vw3KwNMSvAy2Kf7Itb/V3a9yGx0hB8BDAtSZ/pToJOKKYAhq9PSdjUJXxsZycgT0i6d+cKhp1UzaCiPxieY4dkBJHuMiMQ8d1nHBWhEB0ljHubbWGt/1jhR/hBIyMn1oh01bLRhqzR/IysVdZM99j6KbaDkN/jYwujyETAlrWpmS9Wdju02EVYZ06ex6TMj4mkxw/pcwzu5BIsL/hGMOBoKYiwHjbLAEhIsskqfsh5GH1/w/Rb861BQBQ9hAh/MqnVil2O2FGYB0A21bZVqKb55PCqYQETehN0ot8l03b6mk4uVfSO/qesNy7RHsyeN96epIiKhA4GvkTzSgdiIN4Pu27qg+7kkJZKOj5ub44oAt2qQ1tIyKzaRNAh0dZf0wbFKe4xLsbSeSmZdhYR7MZ+SOnVCSW0ZDlPGOOlkyXn9V0JIPrOkvvUewDhpzuntAFHlA2TQbt10y25NBOoG61gXfSkTNtI41+v3zNj7gWngBSMsEsxL4bXsufCVHKA5WppxR5mhkdhiaPZlVYSCh36TH4gmkkd4sciix0bTXLD15bHxzNGBWnha1KXSAZhAeroICDcgs8xX4hze8TP+s4uOl7upzX9qnC+wjt4Hgnrm+zjiRml/t7bjQDJyNge0YpJ8lFGkH98WIhv1LsMRV7ILcqIZxJqKVOIjPhzkS88V0wg0wI4JT11dQRvXcjqSiWDjaG7AqeoVy58il2uCGcPpeSi3n5Yt5cki5RoAvuCCbyrrcOefS4f7l10BfnGuOv5mGpnzI6CNayAJk52r3Z38rYI6lT8eHr5rT/I9GYkNFzfqyigw6yVJsqLAgAGPZmb0A+XDOOWxbg/tEg4l8YbVF/Ugmw/VVZkvzr+79I02105fKmDK71DwaaUCBis5+a1mKrLJ3jtapj8wBlZgAAA=" alt="NARS Orgasm Liquid Blush">
+                <h3>NARS Orgasm Liquid Blush</h3>
+                <p>$95</p>
+                <button class="btn" onclick="addToCart('NARS Orgasm Liquid Blush', 95)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.JtzuQj8yf1adspJhb4nafwHaJo?w=145&h=189&c=7&r=0&o=7&pid=1.7&rm=3" alt="NARS Orgasm Afterglow Blush Balm">
+                <h3>NARS Orgasm Afterglow Blush Balm</h3>
+                <p>$75</p>
+                <button class="btn" onclick="addToCart('NARS Orgasm Afterglow Blush Balm', 75)">Comprar Ahora</button>
+            </div>
+            <div class="product-card">
+                <img src="https://th.bing.com/th/id/OIP.CuNpJ1R6Zl7lpoP0Zp28fgHaHa?w=198&h=198&c=7&r=0&o=7&pid=1.7&rm=3" alt="Fenty Beauty Pro Filt'r Soft Matte Longwear Foundation">
+                <h3>Fenty Beauty Pro Filt'r Soft Matte Longwear Foundation</h3>
+                <p>$120</p>
+                <button class="btn" onclick="addToCart('Fenty Beauty Pro Filt'r Soft Matte Longwear Foundation', 120)">Comprar Ahora</button>
+            </div>
+            
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Tienda de Maquillaje Elegante. Todos los derechos reservados.</p>
+    </footer>
+    <script>
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        let cartCount = localStorage.getItem('cartCount') ? parseInt(localStorage.getItem('cartCount')) : 0;
+        document.getElementById("cart-count").textContent = cartCount;
+
+        // Update auth link based on login status
+        const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
+        const authLink = document.getElementById("auth-link");
+        if (isLoggedIn) {
+            authLink.innerHTML = '<a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a>';
+        }
+
+        function addToCart(productName, price) {
+            if (!isLoggedIn) {
+                alert("Por favor, inicia sesión para agregar productos al carrito.");
+                window.location.href = "login.html";
+                return;
+            }
+            cart.push({ name: productName, price: price });
+            cartCount++;
+            localStorage.setItem('cart', JSON.stringify(cart));
+            localStorage.setItem('cartCount', cartCount);
+            document.getElementById("cart-count").textContent = cartCount;
+            alert(`Agregado al carrito: ${productName} - $${price.toFixed(2)}`);
+        }
+
+        function logout() {
+            localStorage.removeItem('isLoggedIn');
+            alert("Sesión cerrada.");
+            window.location.href = "login.html";
+        }
+
+        function searchProducts() {
+            const input = document.getElementById("search-input").value.toLowerCase();
+            const cards = document.querySelectorAll(".product-card");
+            cards.forEach(card => {
+                const title = card.querySelector("h3").textContent.toLowerCase();
+                card.style.display = title.includes(input) ? "block" : "none";
+            });
+        }
+
+        document.querySelector(".search-bar button").addEventListener("click", searchProducts);
+        document.getElementById("search-input").addEventListener("keypress", function(event) {
+            if (event.key === "Enter") {
+                searchProducts();
+            }
+        });
+    </script>
+</body>
+</html>

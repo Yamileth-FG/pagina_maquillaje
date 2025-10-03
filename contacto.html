@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contáctanos en Tienda de Maquillaje Elegante para cualquier consulta sobre nuestros productos de belleza premium.">
+    <meta name="keywords" content="maquillaje, contacto, belleza, cosméticos, tienda elegante">
+    <title>Contacto - Tienda de Maquillaje Elegante</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+        body {
+            font-family: 'Open Sans', Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fce4ec;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff4081, #e91e63);
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0.5rem 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 1rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #fce4ec;
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #e91e63;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 2rem auto;
+            text-align: left;
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 4px 20px rgba(233, 30, 99, 0.1);
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        label {
+            font-family: 'Open Sans', sans-serif;
+            color: #e91e63;
+            font-weight: 600;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            margin: 0.5rem 0;
+            border: 1px solid #ff4081;
+            border-radius: 5px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #e91e63, #ff4081);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s;
+            margin-top: 1rem;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: linear-gradient(135deg, #c2185b, #d81b60);
+        }
+
+        .search-bar {
+            max-width: 600px;
+            margin: 1rem auto;
+            display: flex;
+            justify-content: center;
+        }
+
+        .search-bar input {
+            flex: 1;
+            padding: 0.8rem;
+            border: 1px solid #ff4081;
+            border-radius: 25px 0 0 25px;
+        }
+
+        .search-bar button {
+            border-radius: 0 25px 25px 0;
+        }
+
+        .confirmation {
+            background: #ffffff;
+            border: 1px solid #ff4081;
+            border-radius: 10px;
+            padding: 1rem;
+            margin: 1rem auto;
+            max-width: 500px;
+            text-align: center;
+            color: #e91e63;
+            font-weight: 600;
+            display: none;
+        }
+
+        footer {
+            background: #ff4081;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            form {
+                max-width: 100%;
+                padding: 1.5rem;
+            }
+        }
+
+        nav ul li a i {
+            margin-right: 0.5rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tienda de Maquillaje Elegante</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="productos.html"><i class="fas fa-box"></i> Productos</a></li>
+                <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                <li><a href="sobre-nosotros.html"><i class="fas fa-info-circle"></i> Sobre Nosotros</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Carrito (<span id="cart-count">0</span>)</a></li>
+                <li id="auth-link"><a href="login.html"><i class="fas fa-sign-in-alt"></i> Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    <main>
+        <h2>Contáctanos</h2>
+        <p>¿Tienes alguna pregunta? Envíanos un mensaje y te responderemos lo antes posible.</p>
+        <form id="contact-form">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" required></textarea>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+        <div id="confirmation-message" class="confirmation">
+            ¡Mensaje enviado! Nos pondremos en contacto pronto.
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Tienda de Maquillaje Elegante. Todos los derechos reservados.</p>
+    </footer>
+    <script>
+        let cartCount = localStorage.getItem('cartCount') ? parseInt(localStorage.getItem('cartCount')) : 0;
+        document.getElementById("cart-count").textContent = cartCount;
+
+        // Update auth link based on login status
+        const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
+        const authLink = document.getElementById("auth-link");
+        if (isLoggedIn) {
+            authLink.innerHTML = '<a href="#" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Cerrar Sesión</a>';
+        }
+
+        document.getElementById("contact-form").addEventListener("submit", function(event) {
+            event.preventDefault();
+            const nombre = document.getElementById("nombre").value;
+            const email = document.getElementById("email").value;
+            const mensaje = document.getElementById("mensaje").value;
+
+            if (nombre && email && mensaje) {
+                document.getElementById("confirmation-message").style.display = "block";
+                this.reset();
+                setTimeout(() => {
+                    document.getElementById("confirmation-message").style.display = "none";
+                }, 3000);
+            }
+        });
+
+        function logout() {
+            localStorage.removeItem('isLoggedIn');
+            alert("Sesión cerrada.");
+            window.location.href = "login.html";
+        }
+
+        function searchProducts() {
+            const input = document.getElementById("search-input").value.toLowerCase();
+            alert(`Buscando: ${input}. Redirigiendo a la página de productos...`);
+            window.location.href = "productos.html";
+        }
+
+        document.querySelector(".search-bar button").addEventListener("click", searchProducts);
+        document.getElementById("search-input").addEventListener("keypress", function(event) {
+            if (event.key === "Enter") {
+                searchProducts();
+            }
+        });
+    </script>
+</body>
+</html>
